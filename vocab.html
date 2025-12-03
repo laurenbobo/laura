@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animal Vocabulary</title>
+<link href="style.css" rel="stylesheet">
+<nav class="navbar">
+        
+    <a href="index.html">Home</a></li>
+    <a href="about.html">Animal Types</a></li>
+    <a href="funfacts.html" class="active">Fun Facts</a></li>
+    <a href="protect.html">Protecting Animals</a>
+    <a href="hub.html">Game</a>
+    <a href="vocab.html"> Animal Vocabulary</a>
+    <a href="contacts.html"> Contacts</a>
+</nav>
+
+<style>
+body {font-family:'Nunito',sans-serif; margin:0; background:#8be0a2; color:#123;}
+.rainbow {text-align:center; font-size:3rem; font-weight:800; margin:20px 0; background:linear-gradient(90deg,#ff3b3b,#ffb347,#ffd54a,#7dd56f,#5fb3ff,#a07bff); -webkit-background-clip:text; color:transparent; animation:hue 6s linear infinite;}
+@keyframes hue {0%{filter:hue-rotate(0deg);}100%{filter:hue-rotate(360deg);}}
+.letters{text-align:center; margin-bottom:16px;}
+.filter-btn{display:inline-block; padding:8px 14px; margin:4px; border-radius:12px; background:rgba(255,255,255,0.9); color:#123; font-weight:600; border:1px solid rgba(0,0,0,0.08); box-shadow:0 2px 6px rgba(0,0,0,0.06); text-decoration:none; transition:all 0.2s ease;}
+.filter-btn:hover{transform:translateY(-4px); box-shadow:0 10px 20px rgba(0,0,0,0.1); background:#f0fff0;}
+.vocab-container{padding:16px;}
+.letter-section{margin-bottom:36px;}
+.letter-header{font-size:2rem; font-weight:800; color:#2f6b2f; margin-bottom:12px;}
+.cards-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px;}
+.word-card{background:rgba(255,255,255,0.95); border-radius:16px; padding:14px; border:1px solid rgba(0,0,0,0.06); transition:transform 0.3s ease, box-shadow 0.3s ease; position:relative; overflow:hidden;}
+.word-card:hover{transform:translateY(-6px) scale(1.02); box-shadow:0 12px 24px rgba(0,0,0,0.1);}
+.card-top{display:flex; align-items:center; gap:12px;}
+.emoji{font-size:2rem; width:50px; height:50px; border-radius:12px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#fff,#f3fff3); box-shadow:inset 0 -6px 12px rgba(0,0,0,0.03);}
+.card-top h2{margin:0; font-size:1.4rem; color:#2f6b2f;}
+.mini{font-size:0.9rem; color:#386; font-weight:600;}
+.meaning{margin-top:10px; font-weight:600; color:#15421f; opacity:0; transform:translateY(10px); transition:all 0.3s ease;}
+.audio-wrap{margin-top:10px; opacity:0; transition:opacity 0.3s ease;}
+.word-card:hover .meaning, .word-card:hover .audio-wrap{opacity:1; transform:translateY(0);}
+.word-card::after{content:"🍃"; position:absolute; right:-12px; bottom:-16px; font-size:28px; opacity:0.12; transform:rotate(-10deg);}
+</style>
+</head>
+<body>
+
+<h1 class="rainbow">🐾 Animal Vocabulary 🐾</h1>
+
+<div class="letters">
+  <a class="filter-btn" href="#a">A</a><a class="filter-btn" href="#b">B</a><a class="filter-btn" href="#c">C</a>
+  <a class="filter-btn" href="#d">D</a><a class="filter-btn" href="#e">E</a><a class="filter-btn" href="#f">F</a>
+  <a class="filter-btn" href="#g">G</a><a class="filter-btn" href="#h">H</a><a class="filter-btn" href="#i">I</a>
+  <a class="filter-btn" href="#j">J</a><a class="filter-btn" href="#k">K</a><a class="filter-btn" href="#l">L</a>
+  <a class="filter-btn" href="#m">M</a><a class="filter-btn" href="#n">N</a><a class="filter-btn" href="#o">O</a>
+  <a class="filter-btn" href="#p">P</a><a class="filter-btn" href="#q">Q</a><a class="filter-btn" href="#r">R</a>
+  <a class="filter-btn" href="#s">S</a><a class="filter-btn" href="#t">T</a><a class="filter-btn" href="#u">U</a>
+  <a class="filter-btn" href="#v">V</a><a class="filter-btn" href="#w">W</a><a class="filter-btn" href="#x">X</a>
+  <a class="filter-btn" href="#y">Y</a><a class="filter-btn" href="#z">Z</a>
+</div>
+
+<div class="vocab-container">
+
+<!-- A -->
+<div class="letter-section" id="a">
+  <h2 class="letter-header">A</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="a">
+      <div class="card-top"><div class="emoji">🔧</div><h2>Adaptation</h2><div class="mini"></div></div>
+      <p class="meaning">A feature or behavior that helps an animal survive in its environment.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<!-- B -->
+<div class="letter-section" id="b">
+  <h2 class="letter-header">B</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="b">
+      <div class="card-top"><div class="emoji">🌿</div><h2>Biodiversity</h2><div class="mini"></div></div>
+      <p class="meaning">The variety of plants and animals in an ecosystem.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<!-- C -->
+<div class="letter-section" id="c">
+  <h2 class="letter-header">C</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="c">
+      <div class="card-top"><div class="emoji">🦁</div><h2>Carnivore</h2><div class="mini"></div></div>
+      <p class="meaning">An animal that eats other animals.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<!-- D-Z sections follow same format -->
+
+<div class="letter-section" id="d">
+  <h2 class="letter-header">D</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="d">
+      <div class="card-top"><div class="emoji">🌞</div><h2>Diurnal</h2><div class="mini"></div></div>
+      <p class="meaning">Animals that are active during the daytime.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="e">
+  <h2 class="letter-header">E</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="e">
+      <div class="card-top"><div class="emoji">⚠️</div><h2>Endangered</h2><div class="mini"></div></div>
+      <p class="meaning">An animal species at risk of extinction.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="f">
+  <h2 class="letter-header">F</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="f">
+      <div class="card-top"><div class="emoji">🐟</div><h2>Fins</h2><div class="mini"></div></div>
+      <p class="meaning">Body parts that help fish move in water.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="g">
+  <h2 class="letter-header">G</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="g">
+      <div class="card-top"><div class="emoji">🐐</div><h2>Grazer</h2><div class="mini"></div></div>
+      <p class="meaning">An animal that eats mainly grass or low vegetation.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="h">
+  <h2 class="letter-header">H</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="h">
+      <div class="card-top"><div class="emoji">🏞️</div><h2>Habitat</h2><div class="mini"></div></div>
+      <p class="meaning">The natural environment where an animal lives.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="i">
+  <h2 class="letter-header">I</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="i">
+      <div class="card-top"><div class="emoji">🐛</div><h2>Insectivore</h2><div class="mini"></div></div>
+      <p class="meaning">An animal that mainly eats insects.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="j">
+  <h2 class="letter-header">J</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="j">
+      <div class="card-top"><div class="emoji">🐾</div><h2>Juvenile</h2><div class="mini"></div></div>
+      <p class="meaning">A young animal that has not reached adulthood.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="k">
+  <h2 class="letter-header">K</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="k">
+      <div class="card-top"><div class="emoji">🦌</div><h2>Keystone species</h2><div class="mini"></div></div>
+      <p class="meaning">A species that has a huge effect on its environment relative to its number.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="l">
+  <h2 class="letter-header">L</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="l">
+      <div class="card-top"><div class="emoji">🦋</div><h2>Larva</h2><div class="mini"></div></div>
+      <p class="meaning">The early, immature stage of some animals like insects and amphibians.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="m">
+  <h2 class="letter-header">M</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="m">
+      <div class="card-top"><div class="emoji">🕊️</div><h2>Migration</h2><div class="mini"></div></div>
+      <p class="meaning">The seasonal movement of animals from one place to another.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="n">
+  <h2 class="letter-header">N</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="n">
+      <div class="card-top"><div class="emoji">🌙</div><h2>Nocturnal</h2><div class="mini"></div></div>
+      <p class="meaning">Animals that are active at night.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="o">
+  <h2 class="letter-header">O</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="o">
+      <div class="card-top"><div class="emoji">🐷</div><h2>Omnivore</h2><div class="mini"></div></div>
+      <p class="meaning">An animal that eats both plants and animals.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="p">
+  <h2 class="letter-header">P</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="p">
+      <div class="card-top"><div class="emoji">🦅</div><h2>Predator</h2><div class="mini"></div></div>
+      <p class="meaning">An animal that hunts other animals for food.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="q">
+  <h2 class="letter-header">Q</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="q">
+      <div class="card-top"><div class="emoji">🐝</div><h2>Queen</h2><div class="mini"></div></div>
+      <p class="meaning">The reproductive female in a hive of social insects like bees or ants.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="r">
+  <h2 class="letter-header">R</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="r">
+      <div class="card-top"><div class="emoji">🌱</div><h2>Reproduction</h2><div class="mini"></div></div>
+      <p class="meaning">The process by which animals produce offspring.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="s">
+  <h2 class="letter-header">S</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="s">
+      <div class="card-top"><div class="emoji">🦎</div><h2>Scales</h2><div class="mini"></div></div>
+      <p class="meaning">Small plates covering the skin of reptiles and fish.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="t">
+  <h2 class="letter-header">T</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="t">
+      <div class="card-top"><div class="emoji">🐢</div><h2>Terrapin</h2><div class="mini"></div></div>
+      <p class="meaning">A type of turtle that lives in freshwater habitats.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="u">
+  <h2 class="letter-header">U</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="u">
+      <div class="card-top"><div class="emoji">🦑</div><h2>Underwater</h2><div class="mini"></div></div>
+      <p class="meaning">The habitat under the water where fish and other aquatic animals live.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="v">
+  <h2 class="letter-header">V</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="v">
+      <div class="card-top"><div class="emoji">🦇</div><h2>Vampire bat</h2><div class="mini"></div></div>
+      <p class="meaning">A bat that feeds on the blood of other animals.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="w">
+  <h2 class="letter-header">W</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="w">
+      <div class="card-top"><div class="emoji">🦈</div><h2>Whale</h2><div class="mini"></div></div>
+      <p class="meaning">A very large marine mammal living in the ocean.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="x">
+  <h2 class="letter-header">X</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="x">
+      <div class="card-top"><div class="emoji">❌</div><h2>Extinct</h2><div class="mini"></div></div>
+      <p class="meaning">A species that no longer exists anywhere on Earth.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="y">
+  <h2 class="letter-header">Y</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="y">
+      <div class="card-top"><div class="emoji">🐣</div><h2>Youngling</h2><div class="mini"></div></div>
+      <p class="meaning">A recently born or hatched animal.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+<div class="letter-section" id="z">
+  <h2 class="letter-header">Z</h2>
+  <div class="cards-grid">
+    <article class="word-card" data-letter="z">
+      <div class="card-top"><div class="emoji">🦓</div><h2>Zebra</h2><div class="mini"></div></div>
+      <p class="meaning">A black-and-white striped African horse-like animal.</p>
+      <div class="audio-wrap"><audio controls preload="none"><source src="nature-chime.mp3" type="audio/mpeg"></audio></div>
+    </article>
+  </div>
+</div>
+
+</div>
+</body>
+</html>

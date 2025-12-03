@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matching Animals</title>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+
+<a href="hub.html" class="btn" id="back-btn">⬅ Back</a>
+
+<h1 class="title">Matching Animals</h1>
+
+<div id="match-container">
+    <div id="match-grid"></div>
+</div>
+
+<script>
+// MORE ANIMALS — each appears twice
+const animals = [
+    "🐶","🐶",
+    "🐱","🐱",
+    "🐰","🐰",
+    "🦊","🦊",
+    "🐼","🐼",
+    "🐸","🐸",
+    "🐵","🐵",
+    "🦁","🦁"
+];
+
+let shuffled = animals.sort(() => Math.random() - 0.5);
+const grid = document.getElementById("match-grid");
+
+// create cards
+shuffled.forEach(animal => {
+    const div = document.createElement("div");
+    div.classList.add("card");
+    div.dataset.animal = animal;
+    div.textContent = "";
+    grid.appendChild(div);
+});
+
+let first = null;
+let second = null;
+let lock = false;
+
+grid.addEventListener("click", e => {
+    const card = e.target;
+    if (!card.classList.contains("card")) return;
+    if (lock || card === first) return;
+
+    // reveal animal
+    card.textContent = card.dataset.animal;
+
+    if (!first) {
+        first = card;
+    } else {
+        second = card;
+        lock = true;
+
+        if (first.dataset.animal === second.dataset.animal) {
+            first = null;
+            second = null;
+            lock = false;
+        } else {
+            setTimeout(() => {
+                first.textContent = "";
+                second.textContent = "";
+                first = null;
+                second = null;
+                lock = false;
+            }, 800);
+        }
+    }
+});
+</script>
+
+</body>
+</html>
